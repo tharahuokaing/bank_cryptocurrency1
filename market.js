@@ -27,7 +27,7 @@
         price_change_percentage_24h: 0,
         total_volume: 0,
 
-        // Updated logo source to tcoin.jpg
+        // Updated logo source to tcoin_logo.jpg
         image: "tcoin_logo.jpg"
     };
 
@@ -96,7 +96,7 @@
                 <td>
                     <div class="asset-info">
                         <img
-                            src="${coin.id === 't-coin' ? 'tcoin.jpg' : coin.image}"
+                            src="${coin.id === 't-coin' ? 'tcoin_logo.jpg' : coin.image}"
                             alt="${coin.name}"
                             width="24"
                             height="24"
