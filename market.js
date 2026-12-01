@@ -28,7 +28,7 @@
         total_volume: 0,
 
         // Updated logo source to tcoin.jpg
-        image: "tcoin.jpg"
+        image: "tcoin_logo.jpg"
     };
 
     /**
